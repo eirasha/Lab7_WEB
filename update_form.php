@@ -1,6 +1,6 @@
 <?php
 session_start();
-// Q9: Session check. If not logged in, redirect to login.
+// Session check. If not logged in, redirect to login.
 if (!isset($_SESSION['matric'])) {
     header("Location: login.php");
     exit();

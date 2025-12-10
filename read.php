@@ -1,6 +1,6 @@
 <?php
 session_start();
-// Q9: Session Check
+// Session Check
 if (!isset($_SESSION['matric'])) {
     header("Location: login.php");
     exit();
